@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -15,6 +15,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.118" />
     <PackageReference Include="Toolbox.CommandLine" Version="1.0.31" />
     <PackageReference Include="Toolbox.Core" Version="0.2.6" />
     <PackageReference Include="Toolbox.Help.WinForms" Version="1.0.5" />
@@ -22,27 +23,5 @@
     <PackageReference Include="Toolbox.Xml.Settings" Version="1.0.11" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Compile Update="Properties\Resources.Designer.cs">
-      <DesignTime>True</DesignTime>
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
-  </ItemGroup>
-
-  <ItemGroup>
-    <EmbeddedResource Update="Properties\Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Help/*" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Remove="Help\images.html" />
-    <None Remove="Help\logon.html" />
-    <None Remove="Help\options.html" />
-    <None Remove="Help\slooh.scss" />
-  </ItemGroup>
-
+  <!-- Rest of file... -->
 </Project>
